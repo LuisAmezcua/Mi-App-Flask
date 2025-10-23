@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block title %}Contacto{% endblock %}
+
+{% block content %}
+<h2>Contacto</h2>
+
+<hr>
+
+<h3 style="margin-top: 40px;">Nuestro equipo</h3>
+<div class="cards">
+    <div class="card">
+        <img src="{{ url_for('static', filename='img/contact1.jpg') }}" alt="Contacto 1">
+        <h4>Juan Pérez</h4>
+        <p>Email: juan@cesun.com</p>
+        <p>Tel: +52 123 456 7890</p>
+    </div>
+    <div class="card">
+        <img src="{{ url_for('static', filename='img/contact2.jpg') }}" alt="Contacto 2">
+        <h4>Margara López</h4>
+        <p>Email: maria@cesun.com</p>
+        <p>Tel: +52 987 654 3210</p>
+    </div>
+    <div class="card">
+        <img src="{{ url_for('static', filename='img/contact4.jpg') }}" alt="Contacto 3">
+        <h4>Carlos Martínez</h4>
+        <p>Email: carlos@cesun.com</p>
+        <p>Tel: +52 555 123 4567</p>
+    </div>
+    <div class="card">
+        <img src="{{ url_for('static', filename='img/contact5.jpg') }}" alt="Contacto 3">
+        <h4>El Profe Mike</h4>
+        <p>Email: Mike@cesun.com</p>
+        <p>Tel: +52 555 123 4567</p>
+    </div>
+</div>
+
+{% endblock %}

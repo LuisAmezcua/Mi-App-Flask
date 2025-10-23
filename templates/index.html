@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+
+{% block title %}Inicio{% endblock %}
+
+{% block content %}
+<h2>Bienvenido a la página de inicio</h2>
+<hr>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+<h2 style="margin-top: 40px; text-align:center;">Próximamente Ingeniero</h2>
+<div id="countdown" class="countdown"></div>
+
+<script>
+// Configurar la fecha objetivo
+var fechaObjetivo = new Date("sep 31, 2028 23:59:59").getTime();
+
+// Actualizar cada segundo
+var x = setInterval(function() {
+  var ahora = new Date().getTime();
+  var distancia = fechaObjetivo - ahora;
+
+  var dias = Math.floor(distancia / (1000 * 60 * 60 * 24));
+  var horas = Math.floor((distancia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  var minutos = Math.floor((distancia % (1000 * 60 * 60)) / (1000 * 60));
+  var segundos = Math.floor((distancia % (1000 * 60)) / 1000);
+
+  document.getElementById("countdown").innerHTML =
+    dias + "d " + horas + "h " + minutos + "m " + segundos + "s ";
+
+  if (distancia < 0) {
+    clearInterval(x);
+    document.getElementById("countdown").innerHTML = "¡Ya disponible!";
+  }
+}, 1000);
+</script>
+
+{% endblock %}
+
